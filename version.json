@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "message": "Yeni güncelleme yayınlandı bağlantıyı kopyala ve indir!",
-  "update_url": "https://drive.google.com/file/d/1MiJWI35w0XMxCiYk1Ra7aXuaUaxDiapj/view?usp=drivesdk",
+  "message": "Yeni güncelleme yayınlandı!",
+  "update_url": "https://drive.google.com/uc?export=download&id=1MiJWI35w0XMxCiYk1Ra7aXuaUaxDiapj",
   "notice": true
 }
